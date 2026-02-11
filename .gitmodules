@@ -1,0 +1,9 @@
+[submodule "BlackBox-Sidecar-Java"]
+	path = BlackBox-Sidecar-Java
+	url = git@github.com:verygoodsoftwarecompany/BlackBox-Sidecar-Java.git
+[submodule "BlackBox-eBPF"]
+	path = BlackBox-eBPF
+	url = git@github.com:verygoodsoftwarecompany/BlackBox-eBPF.git
+[submodule "BlackBox-Daemon"]
+	path = BlackBox-Daemon
+	url = git@github.com:verygoodsoftwarecompany/BlackBox-Daemon.git
