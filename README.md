@@ -10,7 +10,7 @@ BlackBox is a Go-based application framework designed to provide a solid foundat
 
 ### Prerequisites
 
-- Go 1.16 or higher
+- Go 1.24 or higher
 
 ### Installation
 
